@@ -1,0 +1,14 @@
+{
+    "buildCommand": "npm run build",
+    "outputDirectory": "build",
+    "installCommand": "npm install",
+    "env": {
+        "NODE_VERSION": "18.17.0"
+    },
+    "regions": ["iad1"],
+    "functions": {
+        "api/**": {
+            "memory": 1024
+        }
+    }
+}
